@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Villo</div>
+            <ul class="links">
+                <li><a href="./index.html" class="main_page">Main Page</a></li>
+                <li><a href="./about.html">About me</a></li>
+                <li><a href="#skill">Skill</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Hello My Name Is <span>Aknar</span></h1><img src="https://lh3.googleusercontent.com/a/ACg8ocJc7LGoVls_OhyL2COo8fyL5YFT91btgVhgDm_sMt6l8YdoSrM=s360-c-no" alt="Me">
+            <p>Im student at Amjilt Cyber Academy and i want to rule the world</p>
+            <a href="#contact" class="btn">Contact Me</a>
+        </section>
+        <section class="skills" id="skill">
+            <h2>My Skills</h2>
+        <div class="skills-cards">
+            <div class="card">
+            <h3>Guitar</h3>
+            <p>I can play Guitar fairly well</p>
+            </div>
+            <div class="card">
+            <h3>HTML & CSS</h3>
+            <p>I can write simple Sites using HTML & CSS</p>
+            </div>
+            <div class="card">
+            <h3>Information</h3>
+            <p>My Information Gathering skills are above average</p>
+            </div>
+        </div>
+        </section>
+    <section id="contact" class="contact">
+      <h2>Contct Me</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Write Your Name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required placeholder="email@example.com">
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Villo.Every Right is protecte.</p>
+  </footer>
+</body>
+</html>
